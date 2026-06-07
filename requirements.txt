@@ -1,0 +1,10 @@
+minigrid>=2.3.0
+gymnasium>=0.29.0
+numpy>=1.24
+Pillow>=9.5
+torch>=2.2
+transformers>=4.40
+safetensors
+matplotlib>=3.7
+pytest>=7.4
+PyYAML>=6.0

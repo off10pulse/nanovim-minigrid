@@ -1,0 +1,20 @@
+init: runs/sft_action/checkpoint
+out: runs/grpo_action
+format: action
+train_env_id: MiniGrid-Empty-Random-6x6-v0
+max_steps: 64
+iterations: 300
+prompts_per_iter: 8
+group_size: 8
+update_epochs: 1
+temperature: 1.0
+lr: 1.0e-6
+clip_eps: 0.2
+kl_coef: 0.05
+grad_clip: 1.0
+eval_every: 10
+eval_episodes: 100
+eval_env_ids:
+  - MiniGrid-Empty-Random-5x5-v0
+  - MiniGrid-Empty-Random-6x6-v0
+  - MiniGrid-Empty-8x8-v0

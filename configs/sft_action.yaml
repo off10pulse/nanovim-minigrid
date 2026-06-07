@@ -1,0 +1,17 @@
+data: data/sft_5x5
+out: runs/sft_action
+format: action
+model_id: lusxvr/nanoVLM-222M
+steps: 3000
+batch_size: 8
+lr: 1.0e-5
+weight_decay: 0.01
+grad_clip: 1.0
+balance: true
+log_every: 50
+eval_every: 500
+eval_episodes: 100
+eval_env_ids:
+  - MiniGrid-Empty-Random-5x5-v0
+  - MiniGrid-Empty-Random-6x6-v0
+  - MiniGrid-Empty-8x8-v0
